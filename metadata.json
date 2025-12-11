@@ -1,0 +1,8 @@
+{
+  "name": "SocialFlow Enterprise",
+  "description": "An enterprise-grade Facebook scheduling tool with AI-powered content generation, conflict detection, and bulk management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
